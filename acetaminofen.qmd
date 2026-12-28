@@ -1,0 +1,90 @@
+---
+title: "Acetaminofen"
+subtitle: "funciones especificas"
+author: "Martin Hernandez"
+format:
+  revealjs:
+    slide-number: c/t
+    theme: default
+    incremental: true
+    scrollable: true
+    transition: fade
+---
+
+## Origen e Historia: ¿De dónde proviene? {transition=zoom .smaller}
+
+:::: {.columns}
+
+::: {.column width="25%"}
+- **1877–1878:**
+
+**Sintetizado por primera vez en laboratorio por el químico estadounidense Harmon Northrop Morse**
+:::
+
+::: {.column width="25%"}
+- **1893:**
+
+Introducido en la medicina clínica por Joseph von Mering, pero se descartó temporalmente por temor a efectos secundarios.
+:::
+
+::: {.column width="25%"}
+- **1948:** 
+
+Los investigadores Bernard Brodie y Julius Axelrod demostraron que el acetaminofén es el metabolito activo responsable del alivio del dolor en medicamentos anteriores (como la fenacetina), pero con menor toxicidad.
+:::
+
+::: {.column width="25%"}
+- **1955:**
+
+Lanzado comercialmente en Estados Unidos bajo el nombre de Tylenol, convirtiéndose rápidamente en uno de los medicamentos de venta libre más utilizados del mundo.
+:::
+
+::::
+
+## Presentaciones Farmacéuticas: Formas de presentación {background="#E3DAC9"}
+
+- Vía oral (sólidos): Tabletas, cápsulas y comprimidos recubiertos (habitualmente de 325 mg, 500 mg o 650 mg).
+- Vía oral (líquidos y pediátricos): Jarabes, suspensiones orales y gotas concentradas para niños.
+- Vía rectal: Supositorios (útiles cuando hay vómitos o dificultad para tragar).
+- Vía intravenosa: Solución inyectable de uso hospitalario para el manejo rápido del dolor o la fiebre en pacientes internados.
+- Combinaciones frecuentes: Suele mezclarse con otros principios activos en medicamentos antigripales o para la migraña.
+
+## Efectos en el Organismo: Efectos terapéuticos y adversos. Efectos terapéuticos (¿Para qué sirve?):
+
+- Analgésico: Alivia el dolor leve a moderado (dolor de cabeza, dental, muscular, menstrual).
+- Antipirético: Reduce la fiebre actuando sobre el centro regulador de la temperatura en el cerebro (hipotálamo).
+- Nota clave: No posee un efecto antiinflamatorio significativo, a diferencia de los AINE (como el ibuprofeno).
+
+Efectos adversos y precauciones:
+
+- En dosis recomendadas: Generalmente es muy seguro y bien tolerado por el estómago.
+- Riesgo principal (Sobredosis): El exceso se metaboliza en el hígado produciendo una sustancia tóxica que puede causar daño hepático grave (hepatotoxicidad).
+- Reacciones poco frecuentes: Erupciones cutáneas o reacciones alérgicas.
+
+## Resumen y Uso Responsable: Conclusiones clave
+
+- Es un medicamento seguro y eficaz con más de un siglo de historia desde su descubrimiento.
+- Su versatilidad de presentaciones permite su uso en casi todas las edades, desde niños hasta adultos mayores.
+- Regla de oro: Respetar siempre la dosis recomendada y revisar las etiquetas de otros medicamentos (especialmente antigripales) para evitar duplicar el consumo y proteger el hígado.
+
+# Veamos
+
+## Esto es un codigo
+
+``` python
+
+def suma(a, b):
+    return a + b
+
+```
+
+## ejecutando el codigo
+``` {python}
+
+def suma(a, b):
+    return a + b
+
+suma(5, 3)
+
+```
+
